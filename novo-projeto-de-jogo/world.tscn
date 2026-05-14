@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://1x0fv0pv2yjy"]
+
+[ext_resource type="PackedScene" uid="uid://766jsikflxl" path="res://player.tscn" id="1_f3sb7"]
+[ext_resource type="Texture2D" uid="uid://efvy1n70kk1b" path="res://tile_0094.png" id="2_fj7yv"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tlwt5"]
+texture = ExtResource("2_fj7yv")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_aqk2v"]
+sources/0 = SubResource("TileSetAtlasSource_tlwt5")
+
+[node name="Player" unique_id=389294508 instance=ExtResource("1_f3sb7")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=333355972]
+position = Vector2(560, 297)
+
+[node name="Node2D" type="Node2D" parent="." index="2" unique_id=506329234]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Node2D" index="0" unique_id=267743713]
+tile_set = SubResource("TileSet_aqk2v")
